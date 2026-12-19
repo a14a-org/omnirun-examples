@@ -6,7 +6,7 @@
     "dev": "tsx --env-file=.env index.ts"
   },
   "dependencies": {
-    "@omnirun/sdk": "^0.6.0",
-    "tsx": "^4.23.15"
+    "@omnirun/sdk": "^0.7.0",
+    "tsx": "^4.23.16"
   }
 }
